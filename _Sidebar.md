@@ -1,4 +1,5 @@
 - [Home](Home)
 - [uVim](uVim)
+- [Markdown editing](Markdown-Editing)
 - [Debugger](Debugger)
 - [Disassembly and instruction help](Debugger-Disassembly)
